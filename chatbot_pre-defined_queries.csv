@@ -1,0 +1,176 @@
+query,intent
+hi,greeting
+hello,greeting
+hey,greeting
+hey bot,greeting
+good morning,greeting
+good evening,greeting
+good night,greeting
+yo,greeting
+whats up,greeting
+greetings,greeting
+hello chatbot,greeting
+hey assistant,greeting
+hi there,greeting
+hi buddy,greeting
+hola,greeting
+how are you,how_are_you
+how you doing,how_are_you
+how r u,how_are_you
+are you fine,how_are_you
+is everything good,how_are_you
+are you okay,how_are_you
+how's your mood,how_are_you
+how is it going,how_are_you
+what is your name,name
+who are you,name
+tell your name,name
+tell me your name,name
+what should I call you,name
+may I know your name,name
+introduce yourself,name
+tell me a joke,joke
+joke please,joke
+make me laugh,joke
+tell a funny line,joke
+i want a joke,joke
+say something funny,joke
+entertain me,joke
+bye,goodbye
+goodbye,goodbye
+see you later,goodbye
+bye bye,goodbye
+quit,goodbye
+exit,goodbye
+catch you later,goodbye
+talk to you soon,goodbye
+see ya,goodbye
+what can you do,capabilities
+your abilities,capabilities
+what are your skills,capabilities
+your capabilities,capabilities
+what work do you do,capabilities
+how you can help me,capabilities
+what all you know,capabilities
+thanks,thanks
+thank you,thanks
+thx,thanks
+tysm,thanks
+thanks a lot,thanks
+i appreciate it,thanks
+that was helpful,thanks
+thank you so much,thanks
+help,help
+help me,help
+i need help,help
+assist me,help
+i need assistance,help
+can you guide me,help
+support me,help
+tell me a fact,fact
+give me a fact,fact
+fact please,fact
+interesting fact,fact
+random fact,fact
+fun fact,fact
+unknown fact,fact
+puzzle please,puzzle
+give puzzle,puzzle
+ask puzzle,puzzle
+puzzle me,puzzle
+challenge me,puzzle
+give a riddle,puzzle
+ask a riddle,puzzle
+answer to puzzle,puzzle_answer
+puzzle answer please,puzzle_answer
+solution to puzzle,puzzle_answer
+tell puzzle answer,puzzle_answer
+give solution,puzzle_answer
+ask me a reasoning question,reasoning_question
+reasoning question please,reasoning_question
+give reasoning,reasoning_question
+test my reasoning,reasoning_question
+reasoning puzzle,reasoning_question
+ask logical reasoning,reasoning_question
+logic question please,reasoning_question
+brain question,reasoning_question
+brain teaser,reasoning_question
+tricky question,reasoning_question
+logical question,reasoning_question
+logic puzzle,reasoning_question
+ask aptitude,aptitude_question
+aptitude please,aptitude_question
+give aptitude question,aptitude_question
+math aptitude,aptitude_question
+basic aptitude,aptitude_question
+hard aptitude,aptitude_question
+aptitude test me,aptitude_question
+quantitative question,aptitude_question
+aptitude exam question,aptitude_question
+aptitude challenge,aptitude_question
+numerical question,aptitude_question
+numeric puzzle,aptitude_question
+ask quiz,quiz_question
+quiz please,quiz_question
+quiz question,quiz_question
+test my knowledge,quiz_question
+general quiz,quiz_question
+gk question,quiz_question
+general knowledge,quiz_question
+history quiz,quiz_question
+science quiz,quiz_question
+sports quiz,quiz_question
+technology quiz,quiz_question
+beauty tips please,beauty_tips
+how to look beautiful,beauty_tips
+give beauty tips,beauty_tips
+skin glow advice,beauty_tips
+hair care tips,beauty_tips
+face care tips,beauty_tips
+make me beautiful,beauty_tips
+glowing skin tips,beauty_tips
+healthy skin care,beauty_tips
+best beauty routine,beauty_tips
+beauty hack,beauty_tips
+study tips please,study_tips
+how to study,study_tips
+suggest study tips,study_tips
+motivate me to study,study_tips
+how to focus on study,study_tips
+study hacks,study_tips
+best study routine,study_tips
+study motivation,study_tips
+memory tips,study_tips
+exam preparation tips,study_tips
+concentration tips,study_tips
+how to get a job,job_tips
+job tips please,job_tips
+need job guidance,job_tips
+help me get a job,job_tips
+freshers job tips,job_tips
+resume tips,job_tips
+interview tips,job_tips
+how to crack interview,job_tips
+job searching tips,job_tips
+professional tips,job_tips
+career guidance,job_tips
+compliment me,compliment_girl
+say something nice,compliment_girl
+compliment a girl,compliment_girl
+say something cute,compliment_girl
+praise me,compliment_girl
+say something sweet,compliment_girl
+compliment beauty,compliment_girl
+nice compliment,compliment_girl
+cute compliment,compliment_girl
+boost confidence,compliment_girl
+i don't know,other
+asdfghjkl,other
+random text,other
+blah blah,other
+nothing,other
+lolololol,other
+???,other
+idk,other
+random words,other
+tell whatever,other
